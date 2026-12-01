@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>ExMachina</title>
+    <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/feed.xml" rel="self" />
+    <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)" />
+    <updated>2026-12-01T18:34:26-03:00</updated>
+    <author>
+        <name>ExMachina</name>
+    </author>
+    <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)</id>
+
+    <entry>
+        <title>Contact for cover art commissions</title>
+        <author>
+            <name>ExMachina</name>
+        </author>
+        <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/contact-for-cover-art-commissions-2/"/>
+        <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/contact-for-cover-art-commissions-2/</id>
+
+        <updated>2026-12-01T18:25:00-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    teste
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>teste</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Ex Machina</title>
+        <author>
+            <name>ExMachina</name>
+        </author>
+        <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/ex-machina-2/"/>
+        <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/ex-machina-2/</id>
+
+        <updated>2026-12-01T16:27:03-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    I am a writer currently working on various projects, including both books and web series. It's hard to concentrate when your mind doesn't stop constantly proposing new ideas, and the next one always seems more interesting than the first. Feel free to follow updates on&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>I am a writer currently working on various projects, including both books and web series.</p>
+<p>It's hard to concentrate when your mind doesn't stop constantly proposing new ideas, and the next one always seems more interesting than the first.</p>
+<p>Feel free to follow updates on my works, future releases, and merchandise.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
