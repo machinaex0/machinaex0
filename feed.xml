@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>ExMachina</title>
-    <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/feed.xml" rel="self" />
-    <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)" />
+    <link href="https://machinaex0.github.io/machinaex0/feed.xml" rel="self" />
+    <link href="https://machinaex0.github.io/machinaex0" />
     <updated>2026-12-01T18:34:26-03:00</updated>
     <author>
         <name>ExMachina</name>
     </author>
-    <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)</id>
+    <id>https://machinaex0.github.io/machinaex0</id>
 
     <entry>
         <title>Contact for cover art commissions</title>
         <author>
             <name>ExMachina</name>
         </author>
-        <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/contact-for-cover-art-commissions-2/"/>
-        <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/contact-for-cover-art-commissions-2/</id>
+        <link href="https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/</id>
 
         <updated>2026-12-01T18:25:00-03:00</updated>
             <summary type="html">
@@ -35,8 +35,8 @@
         <author>
             <name>ExMachina</name>
         </author>
-        <link href="https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/ex-machina-2/"/>
-        <id>https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/ex-machina-2/</id>
+        <link href="https://machinaex0.github.io/machinaex0/ex-machina-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/ex-machina-2/</id>
 
         <updated>2026-12-01T16:27:03-03:00</updated>
             <summary type="html">

@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://[machinaex0.github.io/machinaex0](https://machinaex0.github.io/machinaex0)/sitemap.xml
+Sitemap: https://machinaex0.github.io/machinaex0/sitemap.xml
