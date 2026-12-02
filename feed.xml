@@ -3,12 +3,40 @@
     <title>ExMachina</title>
     <link href="https://machinaex0.github.io/machinaex0/feed.xml" rel="self" />
     <link href="https://machinaex0.github.io/machinaex0" />
-    <updated>2026-12-01T18:34:26-03:00</updated>
+    <updated>2026-12-01T22:31:02-03:00</updated>
     <author>
         <name>ExMachina</name>
     </author>
     <id>https://machinaex0.github.io/machinaex0</id>
 
+    <entry>
+        <title>Comments</title>
+        <author>
+            <name>ExMachina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/comments-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/comments-2/</id>
+
+        <updated>2026-12-01T22:31:02-03:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                <div id="echothread" data-shortname="exmachina" data-api-key="Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc"></div>
+<!-- Optional fields:
+  data-identifier="your-stable-page-id"   (recommended: keeps comments attached if the URL changes)
+  data-page-url="https://example.com/post/slug"
+  data-lang="en | ko | it | zh | el"   (UI language; auto-detected from the browser when omitted)
+  data-theme="light | dark | #hexcolor"
+  data-theme-source="--color-bg"   (read a host CSS variable as the widget background)
+  data-accent-color="#e8353a"
+  data-auth-button-style="icons | labelled"   (icons = icon-only; labelled = keep text labels even with many providers)
+-->
+<p>
+<script src="https://cdn.echothread.io/widget.js" async=""></script>
+</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Contact for cover art commissions</title>
         <author>

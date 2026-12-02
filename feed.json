@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "https://machinaex0.github.io/machinaex0/comments-2/",
+            "url": "https://machinaex0.github.io/machinaex0/comments-2/",
+            "title": "Comments",
+            "content_html": "<div id=\"echothread\" data-shortname=\"exmachina\" data-api-key=\"Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc\"></div>\n<!-- Optional fields:\n  data-identifier=\"your-stable-page-id\"   (recommended: keeps comments attached if the URL changes)\n  data-page-url=\"https://example.com/post/slug\"\n  data-lang=\"en | ko | it | zh | el\"   (UI language; auto-detected from the browser when omitted)\n  data-theme=\"light | dark | #hexcolor\"\n  data-theme-source=\"--color-bg\"   (read a host CSS variable as the widget background)\n  data-accent-color=\"#e8353a\"\n  data-auth-button-style=\"icons | labelled\"   (icons = icon-only; labelled = keep text labels even with many providers)\n-->\n<p>\n<script src=\"https://cdn.echothread.io/widget.js\" async=\"\"></script>\n</p>",
+            "author": {
+                "name": "ExMachina"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-01T22:31:02-03:00",
+            "date_modified": "2026-12-01T22:31:02-03:00"
+        },
+        {
             "id": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "url": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "title": "Contact for cover art commissions",
