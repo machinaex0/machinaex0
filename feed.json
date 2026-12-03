@@ -27,15 +27,15 @@
             "id": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "url": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "title": "Contact for cover art commissions",
-            "summary": "teste",
-            "content_html": "<p>teste</p>\n<p> </p>",
+            "summary": "<p>ggg</p>\n",
+            "content_html": "<p>ggg</p>\n\n<p> </p>",
             "author": {
                 "name": "ExMachina"
             },
             "tags": [
             ],
             "date_published": "2026-12-01T18:25:00-03:00",
-            "date_modified": "2026-12-01T18:34:26-03:00"
+            "date_modified": "2026-12-01T23:50:35-03:00"
         },
         {
             "id": "https://machinaex0.github.io/machinaex0/ex-machina-2/",
@@ -49,7 +49,7 @@
             "tags": [
             ],
             "date_published": "2026-12-01T16:27:03-03:00",
-            "date_modified": "2026-12-01T16:34:15-03:00"
+            "date_modified": "2026-12-01T23:18:12-03:00"
         }
     ]
 }
