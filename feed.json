@@ -7,16 +7,29 @@
     "user_comment": "",
     "icon": "https://machinaex0.github.io/machinaex0/media/website/Logo-20261204040322.png",
     "author": {
-        "name": "ExMachina"
+        "name": "Ex Machina"
     },
     "items": [
+        {
+            "id": "https://machinaex0.github.io/machinaex0/machina-news/",
+            "url": "https://machinaex0.github.io/machinaex0/machina-news/",
+            "title": "Machina News",
+            "content_html": "\n<p> </p>",
+            "author": {
+                "name": "Ex Machina"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-04T22:50:55-03:00",
+            "date_modified": "2026-12-04T22:50:55-03:00"
+        },
         {
             "id": "https://machinaex0.github.io/machinaex0/comments-2/",
             "url": "https://machinaex0.github.io/machinaex0/comments-2/",
             "title": "Comments",
             "content_html": "<div id=\"echothread\" data-shortname=\"exmachina\" data-api-key=\"Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc\"></div>\n<!-- Optional fields:\n  data-identifier=\"your-stable-page-id\"   (recommended: keeps comments attached if the URL changes)\n  data-page-url=\"https://example.com/post/slug\"\n  data-lang=\"en | ko | it | zh | el\"   (UI language; auto-detected from the browser when omitted)\n  data-theme=\"light | dark | #hexcolor\"\n  data-theme-source=\"--color-bg\"   (read a host CSS variable as the widget background)\n  data-accent-color=\"#e8353a\"\n  data-auth-button-style=\"icons | labelled\"   (icons = icon-only; labelled = keep text labels even with many providers)\n-->\n<p>\n<script src=\"https://cdn.echothread.io/widget.js\" async=\"\"></script>\n</p>",
             "author": {
-                "name": "ExMachina"
+                "name": "Ex Machina"
             },
             "tags": [
             ],
@@ -27,15 +40,15 @@
             "id": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "url": "https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/",
             "title": "Novels And Comics",
-            "summary": "Nuts and Curses + Sinopse Webnovel • Adventure, Comedy, Romance Horif was a peasant from the Dawnivy Kingdom, a realm known for its&hellip;",
-            "content_html": "<div class=\"obras-grid\"><br>\n<details class=\"obra-card\">\n<summary><img loading=\"lazy\" src=\"https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png\" alt=\"Capa Nut and Curses\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.png 300w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.png 480w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.png 768w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.png 1024w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.png 1360w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.png 1600w\"><span class=\"obra-card-title\">Nuts and Curses</span> <span class=\"obra-card-badge\">+ Sinopse</span></summary>\n<div class=\"obra-sinopse\">\n<p><strong>Webnovel</strong> • Adventure, Comedy, Romance</p>\n<p>Horif was a peasant from the Dawnivy Kingdom, a realm known for its low tolerance toward the magical world. Despite his efforts, Horif accumulated failures in everything he did and was on the verge of giving up, until he accepted a quest to collect tributes from a witch in the Glamber Forest. That decision changed his life forever after he was bewitched by the witch, who transformed him into a squirrel. Faced with this predicament, Horif begins to confront new challenges and is introduced to the study of magic, which he will use to overcome fresh obstacles in his path and discover just how limited his worldview had been from spending his childhood in a kingdom where the use of magic was forbidden.</p>\n<a href=\"https://www.royalroad.com/fiction/166197/nut-and-curses\" target=\"_blank\" rel=\"noopener\" class=\"obra-btn\">Read on Royal Road</a></div>\n</details>\n</div>",
+            "summary": "<!-- <div style=\"height: 2rem;\" aria-hidden=\"true\"> </div> -->\n<div class=\"centred-image\" aria-hidden=\"true\">",
+            "content_html": "<!-- <div style=\"height: 2rem;\" aria-hidden=\"true\"> </div> -->\n<div class=\"centred-image\" aria-hidden=\"true\"></div>\n<div class=\"obras-grid\">\n<details class=\"obra-card\">\n<summary><img loading=\"lazy\" src=\"https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png\" alt=\"Capa Nut and Curses\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.png 300w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.png 480w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.png 768w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.png 1024w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.png 1360w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.png 1600w\"><span class=\"obra-card-title\">Nuts and Curses</span> <span class=\"obra-card-badge\">+ Sinopse</span></summary>\n<div class=\"obra-sinopse\">\n<p><strong>Webnovel</strong> • Adventure, Comedy, Romance</p>\n<p>Horif was a peasant from the Dawnivy Kingdom, a realm known for its low tolerance toward the magical world. Despite his efforts, Horif accumulated failures in everything he did and was on the verge of giving up, until he accepted a quest to collect tributes from a witch in the Glamber Forest. That decision changed his life forever after he was bewitched by the witch, who transformed him into a squirrel. Faced with this predicament, Horif begins to confront new challenges and is introduced to the study of magic, which he will use to overcome fresh obstacles in his path and discover just how limited his worldview had been from spending his childhood in a kingdom where the use of magic was forbidden.</p>\n<a href=\"https://www.royalroad.com/fiction/166197/nut-and-curses\" target=\"_blank\" rel=\"noopener\" class=\"obra-btn\">Read on Royal Road</a></div>\n</details>\n</div>",
             "author": {
-                "name": "ExMachina"
+                "name": "Ex Machina"
             },
             "tags": [
             ],
             "date_published": "2026-12-01T18:25:00-03:00",
-            "date_modified": "2026-12-04T17:29:33-03:00"
+            "date_modified": "2026-12-04T18:11:53-03:00"
         },
         {
             "id": "https://machinaex0.github.io/machinaex0/ex-machina-2/",
@@ -44,7 +57,7 @@
             "summary": "<p>I'm an author &amp; illustrator juggling several projects, including books, web series, and manga.</p>\n",
             "content_html": "<p>I'm an author &amp; illustrator juggling several projects, including books, web series, and manga.</p>\n\n<p>It's hard to stay focused when my mind never stops throwing out new ideas—and the next one always feels more exciting than the last.</p>\n<p>I want to build something rewarding that I can be proud of when I look back and see how much it has grown—every struggle along the way will be worth it once I get there.</p>\n<p>Feel free to follow updates on my works, releases, and future merchandise.</p>\n<p> </p>",
             "author": {
-                "name": "ExMachina"
+                "name": "Ex Machina"
             },
             "tags": [
             ],

@@ -3,16 +3,33 @@
     <title>ExMachina</title>
     <link href="https://machinaex0.github.io/machinaex0/feed.xml" rel="self" />
     <link href="https://machinaex0.github.io/machinaex0" />
-    <updated>2026-12-04T17:29:33-03:00</updated>
+    <updated>2026-12-04T22:50:55-03:00</updated>
     <author>
-        <name>ExMachina</name>
+        <name>Ex Machina</name>
     </author>
     <id>https://machinaex0.github.io/machinaex0</id>
 
     <entry>
+        <title>Machina News</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/machina-news/"/>
+        <id>https://machinaex0.github.io/machinaex0/machina-news/</id>
+
+        <updated>2026-12-04T22:50:55-03:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
         <title>Comments</title>
         <author>
-            <name>ExMachina</name>
+            <name>Ex Machina</name>
         </author>
         <link href="https://machinaex0.github.io/machinaex0/comments-2/"/>
         <id>https://machinaex0.github.io/machinaex0/comments-2/</id>
@@ -40,7 +57,7 @@
     <entry>
         <title>Novels And Comics</title>
         <author>
-            <name>ExMachina</name>
+            <name>Ex Machina</name>
         </author>
         <link href="https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/"/>
         <id>https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/</id>
@@ -48,12 +65,15 @@
         <updated>2026-12-01T18:25:00-03:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Nuts and Curses + Sinopse Webnovel • Adventure, Comedy, Romance Horif was a peasant from the Dawnivy Kingdom, a realm known for its&hellip;
+                    <!-- <div style="height: 2rem;" aria-hidden="true"> </div> -->
+<div class="centred-image" aria-hidden="true">
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <div class="obras-grid"><br>
+                <!-- <div style="height: 2rem;" aria-hidden="true"> </div> -->
+<div class="centred-image" aria-hidden="true"></div>
+<div class="obras-grid">
 <details class="obra-card">
 <summary><img loading="lazy" src="https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png" alt="Capa Nut and Curses" sizes="(max-width: 48em) 100vw, 768px" srcset="https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.png 300w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.png 480w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.png 768w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.png 1024w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.png 1360w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.png 1600w"><span class="obra-card-title">Nuts and Curses</span> <span class="obra-card-badge">+ Sinopse</span></summary>
 <div class="obra-sinopse">
@@ -68,7 +88,7 @@
     <entry>
         <title>Ex Machina</title>
         <author>
-            <name>ExMachina</name>
+            <name>Ex Machina</name>
         </author>
         <link href="https://machinaex0.github.io/machinaex0/ex-machina-2/"/>
         <id>https://machinaex0.github.io/machinaex0/ex-machina-2/</id>
