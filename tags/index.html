@@ -10,13 +10,46 @@
     "/machina-news/": "See"
   };
 
-  document.querySelectorAll("section.posts a.button").forEach(botao => {
+  // Normaliza o caminho removendo barra final para comparar com segurança
+  const normalizarCaminho = (url) => url.replace(/\/+$/, "");
+
+  const alvosNormalizados = Object.entries(botoesPersonalizados).map(
+    ([trechoUrl, novoTexto]) => [normalizarCaminho(trechoUrl), novoTexto]
+  );
+
+  // Seletores cobrindo grade principal e blocos de posts relacionados dentro de posts
+  const seletores = [
+    "section.posts a.button",
+    ".posts a.button",
+    ".related-posts a.button",
+    ".related-posts .button",
+    "[class*='related'] a.button",
+    "[class*='related'] .button",
+    ".post .posts a.button",
+    ".post-entry .posts a.button"
+  ].join(", ");
+
+  document.querySelectorAll(seletores).forEach(botao => {
     const link = botao.getAttribute("href");
     if (!link) return;
 
-    for (const [trechoUrl, novoTexto] of Object.entries(botoesPersonalizados)) {
-      if (link.endsWith(trechoUrl)) {
-        botao.textContent = novoTexto;
+    // Ignora âncoras puras ou links vazios
+    if (link.startsWith("#")) return;
+
+    const caminhoLimpo = normalizarCaminho(link);
+
+    for (const [alvoLimpo, novoTexto] of alvosNormalizados) {
+      if (caminhoLimpo.endsWith(alvoLimpo)) {
+        // Se o botão tiver apenas texto (ou ícone + texto), atualiza o nó de texto sem destruir ícones internos
+        const textoNode = Array.from(botao.childNodes).find(
+          node => node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0
+        );
+
+        if (textoNode) {
+          textoNode.textContent = ` ${novoTexto} `;
+        } else {
+          botao.textContent = novoTexto;
+        }
         break;
       }
     }
