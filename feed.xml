@@ -3,7 +3,7 @@
     <title>Ex Machina</title>
     <link href="https://machinaex0.github.io/machinaex0/feed.xml" rel="self" />
     <link href="https://machinaex0.github.io/machinaex0" />
-    <updated>2026-12-05T10:05:09-03:00</updated>
+    <updated>2026-12-05T20:14:06-03:00</updated>
     <author>
         <name>Ex Machina</name>
     </author>
@@ -18,11 +18,45 @@
         <id>https://machinaex0.github.io/machinaex0/machina-news/</id>
 
         <updated>2026-12-04T22:50:55-03:00</updated>
-            <summary></summary>
+            <summary type="html">
+                <![CDATA[
+                    <p class="align-center">Project updates &amp; personal news</p>
+
+                ]]>
+            </summary>
         <content type="html">
             <![CDATA[
-                
-<p> </p>
+                <p class="align-center">Project updates &amp; personal news</p>
+
+<section class="news-carousel-wrapper" aria-label="Production updates">
+<div class="news-carousel-header"><span class="news-carousel-hint">Swipe or use arrows →</span>
+<div class="news-carousel-controls"><button class="news-nav-btn news-prev" disabled="disabled" type="button" aria-label="Previous news">‹</button> <button class="news-nav-btn news-next" type="button" aria-label="Next news">›</button></div>
+</div>
+<div class="news-track" tabindex="0"><!-- NOTÍCIA MAIS RECENTE (Sempre coloque as novas aqui no topo) -->
+<article class="news-card is-latest">
+<div class="news-meta"><span class="news-badge">Latest</span> <time datetime="2026-12-05">Dec 05, 2026</time></div>
+<h3 class="news-title">New website</h3>
+<p class="news-excerpt">Modesty aside, it turned out awesome.</p>
+</article>
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-29">Nov 29, 2026</time></div>
+<h3 class="news-title">Museum</h3>
+<p class="news-excerpt">I'm thinking about creating a tab to put art I don't plan to use—either because they're beta versions or because I didn't think they were good enough, haha.</p>
+</article>
+<!-- NOTÍCIA ANTERIOR -->
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-29">Nov 29, 2026</time></div>
+<h3 class="news-title">I'm focused</h3>
+<p class="news-excerpt">I'm currently dedicating 8 hours to the Ex Machina project—it's been rewarding to put my energy into something that makes me happy.</p>
+</article>
+<!-- NOTÍCIA MAIS ANTIGA -->
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-16">Nov 16, 2026</time></div>
+<h3 class="news-title">Simultaneous production</h3>
+<p class="news-excerpt">I'm debating whether adding another web series to production would be too much. I think if I keep releases for the new one spaced out—especially since each chapter would be longer—I could manage it without any issues.</p>
+</article>
+</div>
+</section>
             ]]>
         </content>
     </entry>
@@ -35,10 +69,19 @@
         <id>https://machinaex0.github.io/machinaex0/comments-2/</id>
 
         <updated>2026-12-01T22:31:02-03:00</updated>
-            <summary></summary>
+            <summary type="html">
+                <![CDATA[
+                    <div class="align-center" style="height: 2rem;" aria-hidden="true">Leave a comment here</div>
+<div aria-hidden="true"> </div>
+<div aria-hidden="true">
+                ]]>
+            </summary>
         <content type="html">
             <![CDATA[
-                <div id="echothread" data-shortname="exmachina" data-api-key="Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc"></div>
+                <div class="align-center" style="height: 2rem;" aria-hidden="true">Leave a comment here</div>
+<div aria-hidden="true"> </div>
+<div aria-hidden="true"></div>
+<div id="echothread" data-shortname="exmachina" data-api-key="Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc"></div>
 <!-- Optional fields:
   data-identifier="your-stable-page-id"   (recommended: keeps comments attached if the URL changes)
   data-page-url="https://example.com/post/slug"
@@ -65,21 +108,21 @@
         <updated>2026-12-01T18:25:00-03:00</updated>
             <summary type="html">
                 <![CDATA[
-                    <!-- <div style="height: 2rem;" aria-hidden="true"> </div> -->
-<div class="centred-image" aria-hidden="true">
+                    <p class="align-center">Works catalog</p>
+
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <!-- <div style="height: 2rem;" aria-hidden="true"> </div> -->
-<div class="centred-image" aria-hidden="true"></div>
+                <p class="align-center">Works catalog</p>
+
 <div class="obras-grid">
 <details class="obra-card">
-<summary><img loading="lazy" src="https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png" alt="Capa Nut and Curses" sizes="(max-width: 48em) 100vw, 768px" srcset="https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.png 300w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.png 480w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.png 768w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.png 1024w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.png 1360w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.png 1600w"><span class="obra-card-title">Nuts and Curses</span> <span class="obra-card-badge">+ Sinopse</span></summary>
+<summary><img loading="lazy" src="https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png" alt="Capa Nut and Curses" sizes="(max-width: 48em) 100vw, 768px" srcset="https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.png 300w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.png 480w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.png 768w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.png 1024w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.png 1360w ,https://machinaex0.github.io/machinaex0/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.png 1600w"> <span class="obra-card-header"> <span class="obra-card-title">Nuts and Curses</span> <span class="obra-card-badge">+ Sinopse</span> </span></summary>
 <div class="obra-sinopse">
 <p><strong>Webnovel</strong> • Adventure, Comedy, Romance</p>
 <p>Horif was a peasant from the Dawnivy Kingdom, a realm known for its low tolerance toward the magical world. Despite his efforts, Horif accumulated failures in everything he did and was on the verge of giving up, until he accepted a quest to collect tributes from a witch in the Glamber Forest. That decision changed his life forever after he was bewitched by the witch, who transformed him into a squirrel. Faced with this predicament, Horif begins to confront new challenges and is introduced to the study of magic, which he will use to overcome fresh obstacles in his path and discover just how limited his worldview had been from spending his childhood in a kingdom where the use of magic was forbidden.</p>
-<a href="https://www.royalroad.com/fiction/166197/nut-and-curses" target="_blank" rel="noopener" class="obra-btn">Read on Royal Road</a></div>
+<a href="https://www.royalroad.com/fiction/166197/nut-and-curses" target="_blank" rel="noopener noreferrer" class="obra-btn">Read on Royal Road</a></div>
 </details>
 </div>
             ]]>
