@@ -3,7 +3,7 @@
     <title>Ex Machina</title>
     <link href="https://machinaex0.github.io/machinaex0/feed.xml" rel="self" />
     <link href="https://machinaex0.github.io/machinaex0" />
-    <updated>2026-12-05T20:14:06-03:00</updated>
+    <updated>2026-12-05T22:22:02-03:00</updated>
     <author>
         <name>Ex Machina</name>
     </author>
@@ -20,13 +20,13 @@
         <updated>2026-12-04T22:50:55-03:00</updated>
             <summary type="html">
                 <![CDATA[
-                    <p class="align-center">Project updates &amp; personal news</p>
+                    <p class="news-intro-subtitle">Project updates &amp; personal news</p>
 
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="align-center">Project updates &amp; personal news</p>
+                <p class="news-intro-subtitle">Project updates &amp; personal news</p>
 
 <section class="news-carousel-wrapper" aria-label="Production updates">
 <div class="news-carousel-header"><span class="news-carousel-hint">Swipe or use arrows →</span>
@@ -57,6 +57,199 @@
 </article>
 </div>
 </section>
+<p>
+<script>
+(function () {
+  function initNewsCarousel() {
+    document.querySelectorAll(".news-carousel-wrapper").forEach(function (wrapper) {
+      if (wrapper.dataset.carouselReady === "1") return;
+      wrapper.dataset.carouselReady = "1";
+
+      var track = wrapper.querySelector(".news-track");
+      var prevBtn = wrapper.querySelector(".news-prev");
+      var nextBtn = wrapper.querySelector(".news-next");
+
+      if (!track || !prevBtn || !nextBtn) return;
+
+      var isDown = false;
+      var hasDragged = false;
+      var startX = 0;
+      var startScrollLeft = 0;
+      var prevScrollLeft = 0;
+      var velX = 0;
+      var rafId = null;
+
+      function stopRaf() {
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      }
+
+      function getMaxScroll() {
+        return Math.max(0, track.scrollWidth - track.clientWidth);
+      }
+
+      function getStep() {
+        var firstCard = track.querySelector(".news-card");
+        if (!firstCard) return 320;
+        var cardWidth = firstCard.getBoundingClientRect().width || firstCard.offsetWidth;
+        var gap = parseFloat(getComputedStyle(track).gap) || 20;
+        return Math.max(1, cardWidth + gap);
+      }
+
+      function updateButtons() {
+        var maxScroll = getMaxScroll();
+        var cur = track.scrollLeft;
+
+        if (maxScroll <= 4) {
+          prevBtn.disabled = true;
+          nextBtn.disabled = true;
+          return;
+        }
+
+        prevBtn.disabled = cur <= 4;
+        nextBtn.disabled = cur >= maxScroll - 4;
+      }
+
+      function smoothScrollTo(target) {
+        stopRaf();
+        var maxScroll = getMaxScroll();
+        var to = Math.max(0, Math.min(maxScroll, target));
+        var from = track.scrollLeft;
+        var diff = to - from;
+
+        if (Math.abs(diff) < 1) {
+          track.scrollLeft = to;
+          updateButtons();
+          return;
+        }
+
+        var duration = 320;
+        var startTime = performance.now();
+
+        function easeOutCubic(t) {
+          return 1 - Math.pow(1 - t, 3);
+        }
+
+        function step(now) {
+          var p = Math.min(1, (now - startTime) / duration);
+          track.scrollLeft = from + diff * easeOutCubic(p);
+
+          if (p < 1) {
+            rafId = requestAnimationFrame(step);
+          } else {
+            track.scrollLeft = to;
+            rafId = null;
+            updateButtons();
+          }
+        }
+
+        rafId = requestAnimationFrame(step);
+      }
+
+      prevBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        smoothScrollTo(track.scrollLeft - getStep());
+      });
+
+      nextBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        smoothScrollTo(track.scrollLeft + getStep());
+      });
+
+      function momentumLoop() {
+        var maxScroll = getMaxScroll();
+        track.scrollLeft += velX;
+        velX *= 0.94;
+
+        if (track.scrollLeft <= 0) {
+          track.scrollLeft = 0;
+          velX = 0;
+        } else if (track.scrollLeft >= maxScroll) {
+          track.scrollLeft = maxScroll;
+          velX = 0;
+        }
+
+        if (Math.abs(velX) > 0.4) {
+          rafId = requestAnimationFrame(momentumLoop);
+        } else {
+          velX = 0;
+          rafId = null;
+          updateButtons();
+        }
+      }
+
+      track.addEventListener("mousedown", function (e) {
+        if (e.button !== 0 || e.target.closest("button, a")) return;
+        stopRaf();
+        isDown = true;
+        hasDragged = false;
+        velX = 0;
+        track.classList.add("is-dragging");
+        startX = e.pageX - track.offsetLeft;
+        startScrollLeft = track.scrollLeft;
+        prevScrollLeft = track.scrollLeft;
+      });
+
+      track.addEventListener("mousemove", function (e) {
+        if (!isDown) return;
+        e.preventDefault();
+        var x = e.pageX - track.offsetLeft;
+        var walk = (x - startX) * 1.2;
+
+        if (Math.abs(walk) > 4) {
+          hasDragged = true;
+        }
+
+        track.scrollLeft = startScrollLeft - walk;
+        velX = track.scrollLeft - prevScrollLeft;
+        prevScrollLeft = track.scrollLeft;
+      });
+
+      function onRelease() {
+        if (!isDown) return;
+        isDown = false;
+        track.classList.remove("is-dragging");
+
+        if (hasDragged && Math.abs(velX) > 0.5) {
+          stopRaf();
+          rafId = requestAnimationFrame(momentumLoop);
+        } else {
+          updateButtons();
+        }
+
+        setTimeout(function () {
+          hasDragged = false;
+        }, 0);
+      }
+
+      track.addEventListener("mouseleave", onRelease);
+      window.addEventListener("mouseup", onRelease);
+      track.addEventListener("wheel", stopRaf, { passive: true });
+
+      track.addEventListener("click", function (e) {
+        if (hasDragged) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+      }, true);
+
+      track.addEventListener("scroll", updateButtons, { passive: true });
+      window.addEventListener("resize", updateButtons);
+
+      updateButtons();
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initNewsCarousel);
+  } else {
+    initNewsCarousel();
+  }
+})();
+</script>
+</p>
             ]]>
         </content>
     </entry>
