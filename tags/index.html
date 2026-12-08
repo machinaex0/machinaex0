@@ -2,7 +2,35 @@
                background-image: url(https://machinaex0.github.io/machinaex0/assets/images/overlay.png), linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(https://machinaex0.github.io/machinaex0/media/website/Project-20261204040818.png);
            }</style><noscript><style>img[loading] {
                     opacity: 1;
-                }</style></noscript></head><body class="is-preload tags-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn">Send ticket</button></form></div></div><script>(function () {
+                }</style></noscript><style>/* Hide only targeted post buttons until the script finishes renaming them */
+  :is(
+    section.posts a.button,
+    .posts a.button,
+    .related-posts a.button,
+    .related-posts .button,
+    [class*='related'] a.button,
+    [class*='related'] .button
+  ):is(
+    [href*="/ex-machina-2"],
+    [href*="/contact-for-cover-art-commissions-2"],
+    [href*="/comments-2"],
+    [href*="/machina-news"]
+  ) {
+    opacity: 0;
+    transition: opacity 0.12s ease;
+  }
+
+  /* Reveal buttons once the script completes */
+  body.buttons-ready :is(
+    section.posts a.button,
+    .posts a.button,
+    .related-posts a.button,
+    .related-posts .button,
+    [class*='related'] a.button,
+    [class*='related'] .button
+  ) {
+    opacity: 1;
+  }</style></head><body class="is-preload tags-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn">Send ticket</button></form></div></div><script>(function () {
   var openBtn = document.getElementById("openTicketBtn");
   var closeBtn = document.getElementById("closeTicketBtn");
   var modal = document.getElementById("ticketModal");
@@ -63,16 +91,16 @@
     });
   }
 })();</script><div id="wrapper"><header id="header"><a class="logo logo-image" href="https://machinaex0.github.io/machinaex0/"><img src="https://machinaex0.github.io/machinaex0/media/website/Logo-20261204040322.png" alt="Ex Machina" width="2950" height="2950"></a></header><nav id="nav"><ul class="links"><li><a href="https://patreon.com/ExMachina0" title="Support me" target="_blank">Patreon</a></li><li><a href="https://machinaex0.github.io/machinaex0/f/" title="Contact" target="_self">Contact</a></li></ul><ul class="icons"><li><a href="https://x.com/ExMachina58506" class="icon brands fa-x-twitter"><span class="label">Twitter</span></a></li></ul></nav><main id="main"><header class="page-header"><h1>Tags <sup>(0)</sup></h1><p>Collection of all tags</p></header><section class="posts"></section></main><footer id="copyright"><p class="align-center">© 2026 Ex Machina. All rights reserved.</p></footer></div><script src="https://machinaex0.github.io/machinaex0/assets/js/jquery.min.js?v&#x3D;c9771cc3e90e18f5336eedbd0fffb2cf"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/jquery.scrollex.min.js?v&#x3D;f89065e3d988006af9791b44561d7c90"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/jquery.scrolly.min.js?v&#x3D;1ed5a78bde1476875a40f6b9ff44fc14"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/browser.min.js?v&#x3D;c07298dd19048a8a69ad97e754dfe8d0"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/breakpoints.min.js?v&#x3D;81a479eb099e3b187613943b085923b8"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/util.min.js?v&#x3D;4201a626f8c9b614a663b3a1d7d82615"></script><script src="https://machinaex0.github.io/machinaex0/assets/js/main.min.js?v&#x3D;56233c354bd814758be8bff42f7e13a5"></script><script>/*<![CDATA[*/var images=document.querySelectorAll("img[loading]");for(var i=0;i<images.length;i++){if(images[i].complete){images[i].classList.add("is-loaded")}else{images[i].addEventListener("load",function(){this.classList.add("is-loaded")},false)}};/*]]>*/</script><script>document.addEventListener("DOMContentLoaded", function () {
-  const botoesPersonalizados = {
+  const customButtons = {
     "/ex-machina-2": "Read more",
     "/contact-for-cover-art-commissions-2": "Explore",
     "/comments-2": "Comment",
     "/machina-news": "See"
   };
 
-  const normalizarCaminho = (pathname) => pathname.replace(/\/+$/, "").toLowerCase();
+  const normalizePath = (pathname) => pathname.replace(/\/+$/, "").toLowerCase();
 
-  const seletores = [
+  const selectors = [
     "section.posts a.button",
     ".posts a.button",
     ".related-posts a.button",
@@ -81,31 +109,35 @@
     "[class*='related'] .button"
   ].join(", ");
 
-  document.querySelectorAll(seletores).forEach((botao) => {
-    const href = botao.getAttribute("href");
-    if (!href || href.startsWith("#")) return;
+  try {
+    document.querySelectorAll(selectors).forEach((button) => {
+      const href = button.getAttribute("href");
+      if (!href || href.startsWith("#")) return;
 
-    let caminhoLimpo = "";
-    try {
-      caminhoLimpo = normalizarCaminho(new URL(href, window.location.origin).pathname);
-    } catch {
-      caminhoLimpo = normalizarCaminho(href);
-    }
-
-    for (const [alvo, novoTexto] of Object.entries(botoesPersonalizados)) {
-      if (caminhoLimpo.endsWith(alvo)) {
-        const textoNode = Array.from(botao.childNodes).find(
-          (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0
-        );
-        if (textoNode) {
-          textoNode.textContent = ` ${novoTexto} `;
-        } else {
-          botao.textContent = novoTexto;
-        }
-        break;
+      let cleanPath = "";
+      try {
+        cleanPath = normalizePath(new URL(href, window.location.origin).pathname);
+      } catch {
+        cleanPath = normalizePath(href);
       }
-    }
-  });
+
+      for (const [target, newLabel] of Object.entries(customButtons)) {
+        if (cleanPath.endsWith(target)) {
+          const textNode = Array.from(button.childNodes).find(
+            (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0
+          );
+          if (textNode) {
+            textNode.textContent = ` ${newLabel} `;
+          } else {
+            button.textContent = newLabel;
+          }
+          break;
+        }
+      }
+    });
+  } finally {
+    document.body.classList.add("buttons-ready");
+  }
 });</script><script src="https://gnrcounter.com/counter.php?accId=c9c5fedef0792e9780b080684b1f4881&type=hidden&lang=en"></script><noscript><a href="https://gnrcounter.com" title="Free visitor counter">Free visitor counter</a></noscript><a href="https://machinaex0.github.io/machinaex0/" id="back-to-hub-btn" class="back-to-home-btn" aria-label="Back to previous page"><span>←</span> <span>Back</span></a><script>document.addEventListener("DOMContentLoaded", function () {
   const backBtn = document.getElementById("back-to-hub-btn");
   if (!backBtn) return;
