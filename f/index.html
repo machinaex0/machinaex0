@@ -30,13 +30,17 @@
     [class*='related'] .button
   ) {
     opacity: 1;
-  }</style></head><body class="is-preload page-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn">Send ticket</button></form></div></div><script>(function () {
+  }</style></head><body class="is-preload page-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" maxlength="120" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" maxlength="160" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" maxlength="2000" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn" id="submitTicketBtn">Send ticket</button></form></div></div><script>(function () {
   var openBtn = document.getElementById("openTicketBtn");
   var closeBtn = document.getElementById("closeTicketBtn");
   var modal = document.getElementById("ticketModal");
   var form = document.getElementById("ticketForm");
+  var submitBtn = document.getElementById("submitTicketBtn");
 
   if (!openBtn || !closeBtn || !modal) return;
+
+  var COOLDOWN_SECONDS = 15;
+  var cooldownTimer = null;
 
   function openModal() {
     modal.classList.add("is-open");
@@ -61,7 +65,7 @@
     }
   });
 
-  if (form) {
+  if (form && submitBtn) {
     var fields = form.querySelectorAll("input[required], textarea[required]");
 
     function updateValidationMessage(field) {
@@ -88,6 +92,70 @@
       field.addEventListener("input", function () {
         field.setCustomValidity("");
       });
+    });
+
+    function startCooldown() {
+      var remaining = COOLDOWN_SECONDS;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Ticket sent! (" + remaining + "s)";
+
+      if (cooldownTimer) clearInterval(cooldownTimer);
+
+      cooldownTimer = setInterval(function () {
+        remaining -= 1;
+        if (remaining > 0) {
+          submitBtn.textContent = "Ticket sent! (" + remaining + "s)";
+        } else {
+          clearInterval(cooldownTimer);
+          cooldownTimer = null;
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send ticket";
+        }
+      }, 1000);
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      if (submitBtn.disabled) return;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+
+      var formData = new FormData(form);
+
+      fetch(form.action, {
+        method: "POST",
+        body: formData,
+        headers: {
+          "Accept": "application/json"
+        }
+      })
+        .then(function (response) {
+          return response.json().then(function (data) {
+            return { ok: response.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          if (result.ok && result.data && result.data.success) {
+            form.reset();
+            fields.forEach(updateValidationMessage);
+            startCooldown();
+          } else {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Error — try again";
+            setTimeout(function () {
+              if (!cooldownTimer) submitBtn.textContent = "Send ticket";
+            }, 3000);
+          }
+        })
+        .catch(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Network error — try again";
+          setTimeout(function () {
+            if (!cooldownTimer) submitBtn.textContent = "Send ticket";
+          }, 3000);
+        });
     });
   }
 })();</script><script>(function () {
