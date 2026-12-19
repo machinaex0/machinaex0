@@ -1,0 +1,49 @@
+name: Deploy EN + PT to GitHub Pages
+
+on:
+  push:
+    branches:
+      - en-site
+      - pt-site
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout EN site
+        uses: actions/checkout@v4
+        with:
+          ref: en-site
+          path: dist
+
+      - name: Checkout PT site into /pt
+        uses: actions/checkout@v4
+        with:
+          ref: pt-site
+          path: dist/pt
+
+      - name: Clean git metadata from artifact
+        run: |
+          rm -rf dist/.git dist/pt/.git dist/.github dist/pt/.github
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
