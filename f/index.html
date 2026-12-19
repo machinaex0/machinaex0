@@ -30,47 +30,7 @@
     [class*='related'] .button
   ) {
     opacity: 1;
-  }</style><script>(function () {
-  var EN_HOME = "https://machinaex0.github.io/machinaex0/?lang=en";
-  var STORAGE_KEY = "machinaex0_lang_pref";
-
-  function mountTestButton() {
-    if (document.getElementById("test-en-btn")) return;
-
-    var btn = document.createElement("a");
-    btn.id = "test-en-btn";
-    btn.href = EN_HOME;
-    btn.textContent = "EN test";
-    btn.style.cssText = [
-      "position:fixed",
-      "top:16px",
-      "left:16px",
-      "z-index:99999",
-      "padding:8px 12px",
-      "border-radius:6px",
-      "background:#111",
-      "color:#fff",
-      "font:600 13px/1 system-ui,sans-serif",
-      "text-decoration:none",
-      "border:1px solid rgba(255,255,255,.25)",
-      "box-shadow:0 4px 14px rgba(0,0,0,.35)"
-    ].join(";");
-
-    btn.addEventListener("click", function () {
-      try {
-        sessionStorage.setItem(STORAGE_KEY, "en");
-      } catch (e) {}
-    });
-
-    document.body.appendChild(btn);
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", mountTestButton);
-  } else {
-    mountTestButton();
-  }
-})();</script></head><body class="is-preload page-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" maxlength="120" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" maxlength="160" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" maxlength="2000" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn" id="submitTicketBtn">Send ticket</button></form></div></div><script>(function () {
+  }</style></head><body class="is-preload page-template"><button type="button" class="ticket-float-btn" id="openTicketBtn" aria-label="Open ticket form" title="Open ticket"><span>^</span></button><div class="ticket-modal-backdrop" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle"><div class="ticket-modal-box"><div class="ticket-modal-header"><h3 class="ticket-modal-title" id="ticketModalTitle">Send a Message / Ticket</h3><button type="button" class="ticket-close-btn" id="closeTicketBtn" aria-label="Close">&times;</button></div><form id="ticketForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="9e660ad4-0135-41c0-928a-f7dc01094afd"> <input type="hidden" name="subject" value="New ticket submitted from the website"> <input type="hidden" name="from_name" value="Website Ticket"> <input type="checkbox" name="botcheck" style="display:none"><div class="ticket-field"><label for="ticketName">Your name</label> <input type="text" id="ticketName" name="name" maxlength="120" required placeholder="What should we call you?" data-required-msg="Please fill out this field."></div><div class="ticket-field"><label for="ticketEmail">Your email (for reply)</label> <input type="email" id="ticketEmail" name="email" maxlength="160" required placeholder="you@example.com" data-required-msg="Please fill out this field." data-email-msg="Please enter a valid email address."></div><div class="ticket-field"><label for="ticketMessage">Message or question</label> <textarea id="ticketMessage" name="message" rows="4" maxlength="2000" required placeholder="Write your question or request..." data-required-msg="Please fill out this field."></textarea></div><button type="submit" class="ticket-submit-btn" id="submitTicketBtn">Send ticket</button></form></div></div><script>(function () {
   var openBtn = document.getElementById("openTicketBtn");
   var closeBtn = document.getElementById("closeTicketBtn");
   var modal = document.getElementById("ticketModal");
