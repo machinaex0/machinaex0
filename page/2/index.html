@@ -61,12 +61,12 @@
     }
   } catch (e) {}
 
-  // 4. Evita redirecionar se o usuário veio de outra página do próprio site em EN
+  // 4. Evita redirecionar se o usuário veio da própria versão PT
   if (document.referrer && document.referrer.toLowerCase().indexOf("machinaex0.github.io/machinaex0/pt") !== -1) {
     return;
   }
 
-  // 5. Idioma do navegador (exige 'pt' explícito; ignora es, fr, etc.)
+  // 5. Idioma do navegador ('pt')
   var langs = [];
   if (Array.isArray(navigator.languages) && navigator.languages.length) {
     langs = navigator.languages;
@@ -78,9 +78,7 @@
     return typeof lang === "string" && /^pt(-|$)/i.test(lang.trim());
   });
 
-  if (!hasPtLang) return;
-
-  // 6. Fuso horário lusófono como confirmação extra
+  // 6. Fuso horário lusófono
   var timeZone = "";
   try {
     timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
@@ -119,10 +117,10 @@
     "Asia/Macau"
   ];
 
-  // Se o navegador expuser timezone, exige que seja lusófono; se não expuser, aceita só o idioma pt
-  var tzMatches = !timeZone || ptTimeZones.indexOf(timeZone) !== -1;
+  var tzMatches = ptTimeZones.indexOf(timeZone) !== -1;
 
-  if (hasPtLang && tzMatches) {
+  // Redireciona se o idioma for PT OU se o fuso horário for de um país lusófono
+  if (hasPtLang || tzMatches) {
     try {
       sessionStorage.setItem(STORAGE_KEY, "pt");
     } catch (e) {}
