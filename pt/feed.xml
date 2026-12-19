@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Ex Machina PT</title>
+    <link href="https://machinaex0.github.io/machinaex0/pt/feed.xml" rel="self" />
+    <link href="https://machinaex0.github.io/machinaex0/pt" />
+    <updated>2026-12-19T11:54:00-03:00</updated>
+    <author>
+        <name>Ex Machina</name>
+    </author>
+    <id>https://machinaex0.github.io/machinaex0/pt</id>
+
+    <entry>
+        <title>Test</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/pt/test/"/>
+        <id>https://machinaex0.github.io/machinaex0/pt/test/</id>
+
+        <updated>2026-12-06T10:08:48-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Text
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Text</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Machina News</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/pt/machina-news/"/>
+        <id>https://machinaex0.github.io/machinaex0/pt/machina-news/</id>
+
+        <updated>2026-12-04T22:50:55-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p class="news-intro-subtitle">Project updates &amp; personal news</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="news-intro-subtitle">Project updates &amp; personal news</p>
+
+<section class="news-carousel-wrapper" aria-label="Production updates">
+<div class="news-carousel-header"><span class="news-carousel-hint">Swipe or use arrows →</span>
+<div class="news-carousel-controls"><button class="news-nav-btn news-prev" disabled="disabled" type="button" aria-label="Previous news">‹</button> <button class="news-nav-btn news-next" type="button" aria-label="Next news">›</button></div>
+</div>
+<div class="news-track" tabindex="0"><!-- NOTÍCIA MAIS RECENTE (Sempre coloque as novas aqui no topo) -->
+<article class="news-card is-latest">
+<div class="news-meta"><span class="news-badge">Latest</span> <time datetime="2026-12-05">Dec 05, 2026</time></div>
+<h3 class="news-title">New website</h3>
+<p class="news-excerpt">Modesty aside, it turned out awesome.</p>
+</article>
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-29">Nov 29, 2026</time></div>
+<h3 class="news-title">Museum</h3>
+<p class="news-excerpt">I'm thinking about creating a tab to put art I don't plan to use—either because they're beta versions or because I didn't think they were good enough, haha.</p>
+</article>
+<!-- NOTÍCIA ANTERIOR -->
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-29">Nov 29, 2026</time></div>
+<h3 class="news-title">I'm focused</h3>
+<p class="news-excerpt">I'm currently dedicating 8 hours to the Ex Machina project—it's been rewarding to put my energy into something that makes me happy.</p>
+</article>
+<!-- NOTÍCIA MAIS ANTIGA -->
+<article class="news-card">
+<div class="news-meta"><time datetime="2026-11-16">Nov 16, 2026</time></div>
+<h3 class="news-title">Simultaneous production</h3>
+<p class="news-excerpt">I'm debating whether adding another web series to production would be too much. I think if I keep releases for the new one spaced out—especially since each chapter would be longer—I could manage it without any issues.</p>
+</article>
+</div>
+</section>
+<p>
+<script>
+(function () {
+  function initNewsCarousel() {
+    document.querySelectorAll(".news-carousel-wrapper").forEach(function (wrapper) {
+      if (wrapper.dataset.carouselReady === "1") return;
+      wrapper.dataset.carouselReady = "1";
+
+      var track = wrapper.querySelector(".news-track");
+      var prevBtn = wrapper.querySelector(".news-prev");
+      var nextBtn = wrapper.querySelector(".news-next");
+
+      if (!track || !prevBtn || !nextBtn) return;
+
+      var isDown = false;
+      var hasDragged = false;
+      var startX = 0;
+      var startScrollLeft = 0;
+      var prevScrollLeft = 0;
+      var velX = 0;
+      var rafId = null;
+
+      function stopRaf() {
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      }
+
+      function getMaxScroll() {
+        return Math.max(0, track.scrollWidth - track.clientWidth);
+      }
+
+      function getStep() {
+        var firstCard = track.querySelector(".news-card");
+        if (!firstCard) return 320;
+        var cardWidth = firstCard.getBoundingClientRect().width || firstCard.offsetWidth;
+        var gap = parseFloat(getComputedStyle(track).gap) || 20;
+        return Math.max(1, cardWidth + gap);
+      }
+
+      function updateButtons() {
+        var maxScroll = getMaxScroll();
+        var cur = track.scrollLeft;
+
+        if (maxScroll <= 4) {
+          prevBtn.disabled = true;
+          nextBtn.disabled = true;
+          return;
+        }
+
+        prevBtn.disabled = cur <= 4;
+        nextBtn.disabled = cur >= maxScroll - 4;
+      }
+
+      function smoothScrollTo(target) {
+        stopRaf();
+        var maxScroll = getMaxScroll();
+        var to = Math.max(0, Math.min(maxScroll, target));
+        var from = track.scrollLeft;
+        var diff = to - from;
+
+        if (Math.abs(diff) < 1) {
+          track.scrollLeft = to;
+          updateButtons();
+          return;
+        }
+
+        var duration = 320;
+        var startTime = performance.now();
+
+        function easeOutCubic(t) {
+          return 1 - Math.pow(1 - t, 3);
+        }
+
+        function step(now) {
+          var p = Math.min(1, (now - startTime) / duration);
+          track.scrollLeft = from + diff * easeOutCubic(p);
+
+          if (p < 1) {
+            rafId = requestAnimationFrame(step);
+          } else {
+            track.scrollLeft = to;
+            rafId = null;
+            updateButtons();
+          }
+        }
+
+        rafId = requestAnimationFrame(step);
+      }
+
+      prevBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        smoothScrollTo(track.scrollLeft - getStep());
+      });
+
+      nextBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        smoothScrollTo(track.scrollLeft + getStep());
+      });
+
+      function momentumLoop() {
+        var maxScroll = getMaxScroll();
+        track.scrollLeft += velX;
+        velX *= 0.94;
+
+        if (track.scrollLeft <= 0) {
+          track.scrollLeft = 0;
+          velX = 0;
+        } else if (track.scrollLeft >= maxScroll) {
+          track.scrollLeft = maxScroll;
+          velX = 0;
+        }
+
+        if (Math.abs(velX) > 0.4) {
+          rafId = requestAnimationFrame(momentumLoop);
+        } else {
+          velX = 0;
+          rafId = null;
+          updateButtons();
+        }
+      }
+
+      track.addEventListener("mousedown", function (e) {
+        if (e.button !== 0 || e.target.closest("button, a")) return;
+        stopRaf();
+        isDown = true;
+        hasDragged = false;
+        velX = 0;
+        track.classList.add("is-dragging");
+        startX = e.pageX - track.offsetLeft;
+        startScrollLeft = track.scrollLeft;
+        prevScrollLeft = track.scrollLeft;
+      });
+
+      track.addEventListener("mousemove", function (e) {
+        if (!isDown) return;
+        e.preventDefault();
+        var x = e.pageX - track.offsetLeft;
+        var walk = (x - startX) * 1.2;
+
+        if (Math.abs(walk) > 4) {
+          hasDragged = true;
+        }
+
+        track.scrollLeft = startScrollLeft - walk;
+        velX = track.scrollLeft - prevScrollLeft;
+        prevScrollLeft = track.scrollLeft;
+      });
+
+      function onRelease() {
+        if (!isDown) return;
+        isDown = false;
+        track.classList.remove("is-dragging");
+
+        if (hasDragged && Math.abs(velX) > 0.5) {
+          stopRaf();
+          rafId = requestAnimationFrame(momentumLoop);
+        } else {
+          updateButtons();
+        }
+
+        setTimeout(function () {
+          hasDragged = false;
+        }, 0);
+      }
+
+      track.addEventListener("mouseleave", onRelease);
+      window.addEventListener("mouseup", onRelease);
+      track.addEventListener("wheel", stopRaf, { passive: true });
+
+      track.addEventListener("click", function (e) {
+        if (hasDragged) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+      }, true);
+
+      track.addEventListener("scroll", updateButtons, { passive: true });
+      window.addEventListener("resize", updateButtons);
+
+      updateButtons();
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initNewsCarousel);
+  } else {
+    initNewsCarousel();
+  }
+})();
+</script>
+</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Comentários</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/pt/comments-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/pt/comments-2/</id>
+
+        <updated>2026-12-01T22:31:02-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <div class="align-center" style="height: 2rem;" aria-hidden="true">Leave a comment here</div>
+<div aria-hidden="true"> </div>
+<div aria-hidden="true">
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <div class="align-center" style="height: 2rem;" aria-hidden="true">Leave a comment here</div>
+<div aria-hidden="true"> </div>
+<div aria-hidden="true"></div>
+<div id="echothread" data-shortname="exmachina" data-api-key="Mbs9DCJdMefmT5kWCvj4SG_AsXqbO9BzOyAcNEsPmpc"></div>
+<!-- Optional fields:
+  data-identifier="your-stable-page-id"   (recommended: keeps comments attached if the URL changes)
+  data-page-url="https://example.com/post/slug"
+  data-lang="en | ko | it | zh | el"   (UI language; auto-detected from the browser when omitted)
+  data-theme="light | dark | #hexcolor"
+  data-theme-source="--color-bg"   (read a host CSS variable as the widget background)
+  data-accent-color="#e8353a"
+  data-auth-button-style="icons | labelled"   (icons = icon-only; labelled = keep text labels even with many providers)
+-->
+<p>
+<script src="https://cdn.echothread.io/widget.js" async=""></script>
+</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Novels and Comics</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/pt/contact-for-cover-art-commissions-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/pt/contact-for-cover-art-commissions-2/</id>
+
+        <updated>2026-12-01T18:25:00-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p class="align-center">Works catalog</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="align-center">Works catalog</p>
+
+<div class="obras-grid">
+<details class="obra-card">
+<summary><img loading="lazy" src="https://machinaex0.github.io/machinaex0/pt/media/posts/6/Coverfinalnac-20261112101057-2.png" alt="Capa Nut and Curses" sizes="(max-width: 48em) 100vw, 768px" srcset="https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xs.webp 300w ,https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-sm.webp 480w ,https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-md.webp 768w ,https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-lg.webp 1024w ,https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-xl.webp 1360w ,https://machinaex0.github.io/machinaex0/pt/media/posts/6/responsive/Coverfinalnac-20261112101057-2-2xl.webp 1600w"> <span class="obra-card-header"> <span class="obra-card-title">Nuts and Curses</span> <span class="obra-card-badge">+ Sinopse</span> </span></summary>
+<div class="obra-sinopse">
+<p><strong>Webnovel</strong> • Adventure, Comedy, Romance</p>
+<p>Horif was a peasant from the Dawnivy Kingdom, a realm known for its low tolerance toward the magical world. Despite his efforts, Horif accumulated failures in everything he did and was on the verge of giving up, until he accepted a quest to collect tributes from a witch in the Glamber Forest. That decision changed his life forever after he was bewitched by the witch, who transformed him into a squirrel. Faced with this predicament, Horif begins to confront new challenges and is introduced to the study of magic, which he will use to overcome fresh obstacles in his path and discover just how limited his worldview had been from spending his childhood in a kingdom where the use of magic was forbidden.</p>
+<a href="https://www.royalroad.com/fiction/166197/nut-and-curses" target="_blank" rel="noopener noreferrer" class="obra-btn">Read on Royal Road</a></div>
+</details>
+</div>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Sobre o criador</title>
+        <author>
+            <name>Ex Machina</name>
+        </author>
+        <link href="https://machinaex0.github.io/machinaex0/pt/ex-machina-2/"/>
+        <id>https://machinaex0.github.io/machinaex0/pt/ex-machina-2/</id>
+
+        <updated>2026-12-01T16:27:03-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p>I'm an author &amp; illustrator juggling several projects, including books, web series, and manga.</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>I'm an author &amp; illustrator juggling several projects, including books, web series, and manga.</p>
+
+<p>It's hard to stay focused when my mind never stops throwing out new ideas—and the next one always feels more exciting than the last.</p>
+<p>I want to build something rewarding that I can be proud of when I look back and see how much it has grown—every struggle along the way will be worth it once I get there.</p>
+<p>Feel free to follow updates on my works, releases, and future merchandise.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
