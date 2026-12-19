@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://machinaex0.github.io/machinaex0/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://machinaex0.github.io/machinaex0/pt/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://machinaex0.github.io/machinaex0/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/</loc>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/comments-2/</loc>
-<lastmod>2026-12-05T19:29:15-03:00</lastmod>
+<loc>https://machinaex0.github.io/machinaex0/pt/comments-2/</loc>
+<lastmod>2026-12-19T11:54:00-03:00</lastmod>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/contact-for-cover-art-commissions-2/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/contact-for-cover-art-commissions-2/</loc>
 <lastmod>2026-12-08T14:07:43-03:00</lastmod>
 <image:image>
-<image:loc>https://machinaex0.github.io/machinaex0/media/posts/6/Coverfinalnac-20261112101057-2.png</image:loc>
+<image:loc>https://machinaex0.github.io/machinaex0/pt/media/posts/6/Coverfinalnac-20261112101057-2.png</image:loc>
 <image:title><![CDATA[Capa Nut and Curses]]></image:title>
 </image:image>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/ex-machina-2/</loc>
-<lastmod>2026-12-09T13:54:57-03:00</lastmod>
+<loc>https://machinaex0.github.io/machinaex0/pt/ex-machina-2/</loc>
+<lastmod>2026-12-19T11:53:18-03:00</lastmod>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/f/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/f/</loc>
 <lastmod>2026-12-04T21:32:47-03:00</lastmod>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/machina-news/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/machina-news/</loc>
 <lastmod>2026-12-05T22:22:02-03:00</lastmod>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/page/2/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/page/2/</loc>
 </url>
 <url>
-<loc>https://machinaex0.github.io/machinaex0/test/</loc>
+<loc>https://machinaex0.github.io/machinaex0/pt/test/</loc>
 <lastmod>2026-12-06T10:08:48-03:00</lastmod>
 </url>
 </urlset>
